@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Каталог — ТортоТеремок</title>
+    <meta name="description" content="Каталог тортов и пирожных кондитерской ТортоТеремок.">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/main.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <div class="logo">ТортоТеремок</div>
+        <nav>
+            <a href="index.html">Главная</a>
+            <a href="catalog.html">Каталог</a>
+            <a href="about.html">О нас</a>
+            <a href="contacts.html">Контакты</a>
+        </nav>
+    </header>
+
+    <main class="catalog">
+        <h1 class="section-title">Наш каталог</h1>
+        <p class="section-description">
+            Выберите десерт по своему вкусу
+        </p>
+
+        <input
+            type="search"
+            id="search"
+            class="search-input"
+            placeholder="Найти торт или пирожное..."
+        >
+
+        <p class="catalog-intro">
+    На фотографиях представлены варианты оформления тортов.
+    Для создания индивидуального торта под Ваше желание
+    <a href="contacts.html">напишите мне</a>.
+</p>
+
+<div class="filter-buttons">
+    <button class="filter-button active" data-filter="all">Все товары</button>
+    <button class="filter-button" data-filter="cakes">Торты</button>
+    <button class="filter-button" data-filter="desserts">Десерты</button>
+    <button class="filter-button" data-filter="decor">Варианты декора</button>
+</div>
+
+        <div id="products" class="products-grid"></div>
+        <p id="empty-message" class="empty-message" hidden>
+            Ничего не найдено. Попробуйте изменить запрос.
+        </p>
+    </main>
+
+    <footer>
+        <p>© 2026 ТортоТеремок</p>
+    </footer>
+
+</body>
+</html>
+
